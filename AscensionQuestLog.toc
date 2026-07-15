@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: Ascension Quest Logger
+## Author: Valerie
+## Version: 1.1
+## Notes: Logs Quest ID, Quest Name, Race, and Zone.
+## SavedVariables: AscensionQuestLog
+core.lua
